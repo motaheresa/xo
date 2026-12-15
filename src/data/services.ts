@@ -28,7 +28,7 @@ export const services: readonly Service[] = [
   { slug: "ac-control", group: "comfort", image: "/images/service-ac-control.jpg", focus: "50% 20%" },
   { slug: "shading-control", group: "comfort", image: "/images/service-shading-control.jpg", focus: "60% 40%" },
   { slug: "home-theater", group: "entertainment", image: "/images/service-home-theater.jpg", focus: "65% 45%" },
-  { slug: "sound-system", group: "entertainment", image: "/images/service-sound-system.jpg", focus: "40% 25%" },
+  { slug: "sound-system", group: "entertainment", image: "/images/service-sound-system-2.jpg", focus: "50% 50%" },
   { slug: "surveillance-camera", group: "security", image: "/images/service-surveillance-camera.jpg", focus: "75% 25%" },
   { slug: "intrusion-alarm", group: "security", image: "/images/service-intrusion-alarm.jpg", focus: "38% 45%" },
   { slug: "smart-lock", group: "security", image: "/images/service-smart-lock.jpg", focus: "57% 45%" },
